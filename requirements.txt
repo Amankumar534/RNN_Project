@@ -1,0 +1,7 @@
+ipykernel
+pandas
+scikit-learn
+tensorflow
+keras
+numpy
+streamlit
